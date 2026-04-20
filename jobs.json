@@ -1,0 +1,146 @@
+{
+  "generated_at": "2026-04-20T16:47:40.222Z",
+  "total": 14,
+  "jobs": [
+    {
+      "title": "Senior ML Engineer",
+      "department": "Engineering",
+      "location": "Bengaluru / Remote",
+      "type": "Full-time",
+      "experience": "5+ years",
+      "description": "Lead ML model development for computer vision annotation pipelines.",
+      "apply_link": "mailto:careers@imerit.net?subject=Senior%20ML%20Engineer",
+      "slug": "senior-ml-engineer"
+    },
+    {
+      "title": "Data Annotation QA Lead",
+      "department": "Operations",
+      "location": "Kolkata",
+      "type": "Full-time",
+      "experience": "3+ years",
+      "description": "Oversee quality assurance across large-scale annotation projects.",
+      "apply_link": "mailto:careers@imerit.net?subject=QA%20Lead",
+      "slug": "data-annotation-qa-lead"
+    },
+    {
+      "title": "AI Solutions Architect",
+      "department": "Sales & Solutions",
+      "location": "Remote (US)",
+      "type": "Full-time",
+      "experience": "7+ years",
+      "description": "Partner with enterprise clients to design AI data solutions.",
+      "apply_link": "mailto:careers@imerit.net?subject=Solutions%20Architect",
+      "slug": "ai-solutions-architect"
+    },
+    {
+      "title": "Python Backend Engineer",
+      "department": "Engineering",
+      "location": "Bengaluru",
+      "type": "Full-time",
+      "experience": "3+ years",
+      "description": "Build scalable APIs and data pipelines for the Ango Hub platform.",
+      "apply_link": "mailto:careers@imerit.net?subject=Python%20Backend%20Engineer",
+      "slug": "python-backend-engineer"
+    },
+    {
+      "title": "Healthcare AI Specialist",
+      "department": "Domain Experts",
+      "location": "Remote",
+      "type": "Contract",
+      "experience": "4+ years",
+      "description": "Provide clinical expertise for medical imaging AI annotation projects.",
+      "apply_link": "mailto:careers@imerit.net?subject=Healthcare%20AI%20Specialist",
+      "slug": "healthcare-ai-specialist"
+    },
+    {
+      "title": "Frontend Engineer (React)",
+      "department": "Engineering",
+      "location": "Bengaluru / Remote",
+      "type": "Full-time",
+      "experience": "2+ years",
+      "description": "Design and build intuitive UIs for the Ango Hub annotation platform.",
+      "apply_link": "mailto:careers@imerit.net?subject=Frontend%20Engineer",
+      "slug": "frontend-engineer-react"
+    },
+    {
+      "title": "NLP Data Analyst",
+      "department": "Operations",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "experience": "2+ years",
+      "description": "Work on text annotation and sentiment analysis for NLP clients.",
+      "apply_link": "mailto:careers@imerit.net?subject=NLP%20Data%20Analyst",
+      "slug": "nlp-data-analyst"
+    },
+    {
+      "title": "Account Executive – Enterprise",
+      "department": "Sales & Solutions",
+      "location": "New York / Remote",
+      "type": "Full-time",
+      "experience": "5+ years",
+      "description": "Drive enterprise sales for AI data services in North America.",
+      "apply_link": "mailto:careers@imerit.net?subject=Account%20Executive",
+      "slug": "account-executive-enterprise"
+    },
+    {
+      "title": "LiDAR Annotation Specialist",
+      "department": "Operations",
+      "location": "Bengaluru",
+      "type": "Contract",
+      "experience": "1+ years",
+      "description": "Annotate 3D point cloud data for autonomous vehicle clients.",
+      "apply_link": "mailto:careers@imerit.net?subject=LiDAR%20Specialist",
+      "slug": "lidar-annotation-specialist"
+    },
+    {
+      "title": "Product Manager – Ango Hub",
+      "department": "Product",
+      "location": "Bengaluru / Remote",
+      "type": "Full-time",
+      "experience": "4+ years",
+      "description": "Own the product roadmap for Ango Hub annotation tooling.",
+      "apply_link": "mailto:careers@imerit.net?subject=Product%20Manager",
+      "slug": "product-manager-ango-hub"
+    },
+    {
+      "title": "RLHF Trainer – Coding",
+      "department": "Domain Experts",
+      "location": "Remote",
+      "type": "Part-time",
+      "experience": "Software background",
+      "description": "Evaluate and improve LLM code generation via structured RLHF tasks.",
+      "apply_link": "mailto:careers@imerit.net?subject=RLHF%20Trainer",
+      "slug": "rlhf-trainer-coding"
+    },
+    {
+      "title": "Technical Recruiter",
+      "department": "HR",
+      "location": "Bengaluru",
+      "type": "Full-time",
+      "experience": "2+ years",
+      "description": "Source and hire engineering and ML talent to support iMerit growth.",
+      "apply_link": "mailto:careers@imerit.net?subject=Technical%20Recruiter",
+      "slug": "technical-recruiter"
+    },
+    {
+      "title": "Technical Recruiter 2",
+      "department": "HR",
+      "location": "Bengaluru",
+      "type": "Full-time",
+      "experience": "2+ years",
+      "description": "Source and hire engineering and ML talent to support iMerit growth.",
+      "apply_link": "mailto:careers@imerit.net?subject=Technical%20Recruiter",
+      "slug": "technical-recruiter-2"
+    },
+    {
+      "title": "Senior ML Engineer test",
+      "department": "Engineering",
+      "location": "Bengaluru / Remote",
+      "type": "Full-time",
+      "experience": "5+ years",
+      "description": "Lead ML model development for computer vision annotation pipelines.",
+      "apply_link": "mailto:careers@imerit.net?subject=Senior%20ML%20Engineer",
+      "slug": "senior-ml-engineer-test"
+    }
+  ]
+}
